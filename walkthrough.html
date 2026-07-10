@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MUST POC — Demo Walkthrough</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/walkthrough.css">
+</head>
+<body>
+  <div class="print-bar no-print">
+    <p>Save as PDF: use <strong>Print</strong> (Ctrl+P) → choose <strong>Save as PDF</strong></p>
+    <button onclick="window.print()">Print / Save PDF</button>
+    <a href="index.html">← Back to landing</a>
+  </div>
+
+  <!-- Cover -->
+  <section class="page cover">
+    <div class="cover-inner">
+      <div class="logo-mark">M</div>
+      <h1>MUST</h1>
+      <p class="subtitle">Unified Restaurant Operations Platform</p>
+      <div class="cover-divider"></div>
+      <h2>POC Demo Walkthrough</h2>
+      <p class="cover-meta">Prepared for Jamal · Restaurant Owner & Head of Ops</p>
+      <p class="cover-date">June 2026 · Proof of Concept</p>
+    </div>
+  </section>
+
+  <!-- Executive summary -->
+  <section class="page">
+    <h2>Executive Summary</h2>
+    <p class="lead">
+      MUST is a single, all-in-one platform designed to help Jamal manage multiple restaurant branches
+      from one login — with real-time visibility into profitability, purchasing, inventory, recipes,
+      and menus. The system is built franchise-ready, so new locations can be onboarded without
+      rebuilding the technology stack.
+    </p>
+    <div class="highlight-box">
+      <strong>What this POC demonstrates</strong>
+      <p>A complete operational flow using mock data across three locations: Downtown Flagship,
+      Westfield Mall, and International Airport (franchise). No technical setup required —
+      open the live demo in any web browser.</p>
+    </div>
+    <table class="info-table">
+      <tr><th>Client</th><td>Jamal — Owner & Head of Operations</td></tr>
+      <tr><th>Locations in demo</th><td>3 branches (2 company-owned, 1 franchise)</td></tr>
+      <tr><th>Modules</th><td>7 connected modules in one platform</td></tr>
+      <tr><th>Data</th><td>Mock / illustrative (no live integrations)</td></tr>
+      <tr><th>Live demo URL</th><td>Open <code>app.html</code> from the project folder</td></tr>
+    </table>
+  </section>
+
+  <!-- Challenge -->
+  <section class="page">
+    <h2>The Challenge</h2>
+    <p>Jamal operates multiple restaurant branches and needs:</p>
+    <ul>
+      <li>A single unified view of performance across all locations</li>
+      <li>Connected purchasing, inventory, and food costing — not separate spreadsheets</li>
+      <li>Central menu control with flexibility for individual branches</li>
+      <li>A foundation that supports future franchise partners without starting over</li>
+    </ul>
+    <p>The POC shows how MUST addresses each of these needs in one intuitive system designed
+    for non-technical operators.</p>
+  </section>
+
+  <!-- Modules -->
+  <section class="page">
+    <h2>Platform Modules</h2>
+    <table class="module-table">
+      <thead>
+        <tr><th>Module</th><th>What Jamal sees</th><th>Key benefit</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Multi-Branch Dashboard</strong></td>
+          <td>KPIs, branch cards, alerts, trend charts</td>
+          <td>One login, full picture of the business</td>
+        </tr>
+        <tr>
+          <td><strong>P&amp;L Reporting</strong></td>
+          <td>Revenue, COGS, labor, overhead, margin by branch</td>
+          <td>Real-time profit visibility — per branch or consolidated</td>
+        </tr>
+        <tr>
+          <td><strong>Purchase Management</strong></td>
+          <td>Suppliers, PO creation, approval workflow</td>
+          <td>Controlled procurement from request to delivery</td>
+        </tr>
+        <tr>
+          <td><strong>Inventory Management</strong></td>
+          <td>Live stock, low-stock alerts, branch transfers</td>
+          <td>Never run out — reorder before it's a problem</td>
+        </tr>
+        <tr>
+          <td><strong>Recipe Management</strong></td>
+          <td>Standard recipes, ingredient costs, food cost %</td>
+          <td>Know the true cost of every dish on the menu</td>
+        </tr>
+        <tr>
+          <td><strong>Menu Management</strong></td>
+          <td>Central menu, branch customization, push updates</td>
+          <td>Update once, deploy everywhere (with local flexibility)</td>
+        </tr>
+        <tr>
+          <td><strong>Franchise Architecture</strong></td>
+          <td>Role matrix, onboarding flow, scoped access</td>
+          <td>Scale to new franchise partners without rebuilding</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Connected flow -->
+  <section class="page">
+    <h2>How the Modules Connect</h2>
+    <div class="flow-box">
+      Purchases → Inventory → Recipes → Menu → P&amp;L
+    </div>
+    <ol class="flow-detail">
+      <li><strong>Purchases</strong> — Branch managers create purchase orders. Jamal approves. Delivered orders update inventory.</li>
+      <li><strong>Inventory</strong> — Stock levels tracked per branch. Low-stock alerts trigger reorders. Transfers move stock between locations.</li>
+      <li><strong>Recipes</strong> — Each dish has a standardized recipe. Ingredient costs pull from live inventory prices.</li>
+      <li><strong>Menu</strong> — Central menu pushed to all branches. Franchise owners can customize pricing and toggle items locally.</li>
+      <li><strong>P&amp;L</strong> — Revenue and costs roll up automatically. Food cost percentages reflect recipe and inventory data.</li>
+    </ol>
+  </section>
+
+  <!-- Demo script -->
+  <section class="page">
+    <h2>Live Demo Script (≈10 minutes)</h2>
+    <p class="lead">Follow this sequence when presenting to Jamal. Open <strong>app.html</strong> and select roles as indicated.</p>
+
+    <div class="step-block">
+      <span class="step-num">1</span>
+      <div>
+        <h3>Log in as Jamal (Owner)</h3>
+        <p>On the role selection screen, choose <strong>Jamal — Owner & Head of Ops</strong>.</p>
+        <p><em>Say:</em> "This is your command center. One login shows every branch at once."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">2</span>
+      <div>
+        <h3>Explore the Dashboard</h3>
+        <p>Point out consolidated revenue ($241K), net profit, margin, and the three branch cards.</p>
+        <p>Click a branch card to drill down. Show low-stock alerts and pending purchase orders.</p>
+        <p><em>Say:</em> "Alerts surface what needs attention — you don't have to hunt for problems."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">3</span>
+      <div>
+        <h3>Review P&amp;L Reporting</h3>
+        <p>Navigate to <strong>P&amp;L Reporting</strong>. Show consolidated view, then switch to a single branch.</p>
+        <p>Highlight the cost breakdown chart and margin comparison across locations.</p>
+        <p><em>Say:</em> "You can see exactly where each branch stands — and what's eating into margin."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">4</span>
+      <div>
+        <h3>Approve a Purchase Order</h3>
+        <p>Go to <strong>Purchases</strong>. Show the supplier directory and approval workflow.</p>
+        <p>Click <strong>Approve</strong> on a pending PO. Note the toast confirming inventory will update on delivery.</p>
+        <p><em>Say:</em> "Managers request, you approve. Inventory updates automatically — no manual entry."</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>Live Demo Script (continued)</h2>
+
+    <div class="step-block">
+      <span class="step-num">5</span>
+      <div>
+        <h3>Check Inventory &amp; Transfers</h3>
+        <p>Open <strong>Inventory</strong>. Show stock levels across branches and low-stock alerts.</p>
+        <p>Demonstrate <strong>Transfer Stock</strong> to move items between locations.</p>
+        <p><em>Say:</em> "When one branch is low and another has surplus, you transfer — no emergency orders."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">6</span>
+      <div>
+        <h3>Review Recipes &amp; Food Costs</h3>
+        <p>Navigate to <strong>Recipes</strong>. Show the Classic Smash Burger breakdown.</p>
+        <p>Point out ingredient-level costs, food cost percentage, and gross margin per dish.</p>
+        <p><em>Say:</em> "Change an ingredient price here, and menu margins and P&amp;L update everywhere."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">7</span>
+      <div>
+        <h3>Manage the Menu</h3>
+        <p>Go to <strong>Menu</strong>. Preview different branches. Toggle item availability.</p>
+        <p>Click <strong>Push updates to all branches</strong>. Show branch customization examples (Airport pricing).</p>
+        <p><em>Say:</em> "You control the master menu. Branches can customize where it makes sense."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">8</span>
+      <div>
+        <h3>Switch to Franchise Owner</h3>
+        <p>Click <strong>Switch role</strong>. Log in as <strong>Sarah — Franchise Owner</strong>.</p>
+        <p>Show the reduced navigation (no Purchases, Recipes, or Franchise admin). Only Airport data is visible.</p>
+        <p><em>Say:</em> "Same platform, scoped access. Sarah sees her branch — you see everything."</p>
+      </div>
+    </div>
+
+    <div class="step-block">
+      <span class="step-num">9</span>
+      <div>
+        <h3>Show Franchise Onboarding</h3>
+        <p>Switch back to Jamal. Open <strong>Franchise Ready</strong>.</p>
+        <p>Walk through the role matrix and 5-step onboarding flow. Click <strong>Add Location</strong>.</p>
+        <p><em>Say:</em> "When you're ready to add a franchise partner, it's five steps — not a new system."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section class="page">
+    <h2>Role-Based Access</h2>
+    <table class="module-table">
+      <thead>
+        <tr><th>Role</th><th>Scope</th><th>Can do</th><th>Cannot do</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Owner / Head of Ops</strong><br><small>Jamal</small></td>
+          <td>All branches</td>
+          <td>Full P&amp;L, approve POs, edit recipes &amp; menu, onboard franchises</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td><strong>Branch Manager</strong><br><small>Future role</small></td>
+          <td>Single branch</td>
+          <td>Create PO requests, manage local inventory, view branch P&amp;L</td>
+          <td>Edit master recipes, approve POs, see other branches</td>
+        </tr>
+        <tr>
+          <td><strong>Franchise Owner</strong><br><small>Sarah</small></td>
+          <td>Own franchise only</td>
+          <td>Branch dashboard, local inventory, menu toggles &amp; pricing</td>
+          <td>Suppliers, recipes, other branches, franchise admin</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Branches -->
+  <section class="page">
+    <h2>Demo Locations &amp; Sample Data</h2>
+    <table class="module-table">
+      <thead>
+        <tr><th>Branch</th><th>Type</th><th>Manager</th><th>Sample Revenue</th><th>Margin</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Downtown Flagship</td>
+          <td>Company-owned</td>
+          <td>Mike Chen</td>
+          <td>$84,200</td>
+          <td>28.4%</td>
+        </tr>
+        <tr>
+          <td>Westfield Mall</td>
+          <td>Company-owned</td>
+          <td>Lisa Park</td>
+          <td>$61,800</td>
+          <td>22.1%</td>
+        </tr>
+        <tr>
+          <td>International Airport</td>
+          <td>Franchise</td>
+          <td>Sarah Okonkwo</td>
+          <td>$95,400</td>
+          <td>21.8%</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">All figures are illustrative mock data for demonstration purposes.</p>
+  </section>
+
+  <!-- Next steps -->
+  <section class="page">
+    <h2>Recommended Next Steps</h2>
+    <ol class="next-steps">
+      <li><strong>Gather feedback</strong> — Walk Jamal through the demo and capture priorities (which modules matter most day-to-day).</li>
+      <li><strong>Define integrations</strong> — Identify POS, accounting, and supplier systems for live data connections.</li>
+      <li><strong>Scope Phase 1</strong> — Recommend starting with Dashboard + P&amp;L + Inventory for fastest operational impact.</li>
+      <li><strong>Plan franchise rollout</strong> — Define onboarding checklist and permission model for first franchise partner.</li>
+      <li><strong>Production build</strong> — Move from POC to production with real authentication, database, and API integrations.</li>
+    </ol>
+    <div class="highlight-box">
+      <strong>Launch the demo</strong>
+      <p>Open <code>index.html</code> for the overview, then <code>app.html</code> for the interactive platform.
+      No installation or internet connection required (except for chart fonts on first load).</p>
+    </div>
+  </section>
+
+  <section class="page footer-page">
+    <div class="logo-mark sm">M</div>
+    <p><strong>MUST</strong> — Unified Restaurant Operations Platform</p>
+    <p class="muted">Proof of Concept · Mock Data · Built to demonstrate a complete all-in-one solution</p>
+  </section>
+</body>
+</html>
